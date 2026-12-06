@@ -2,7 +2,7 @@
 
 *Not all frameworks deliver the same accuracy.*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/average_accuracy_by_framework)
+[SQL · Hard · on DataDriven](https://datadriven.io/problems/average_accuracy_by_framework)
 
 ## How it went
 
