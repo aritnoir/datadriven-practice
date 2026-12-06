@@ -2,7 +2,7 @@
 
 *Exactly at the median. Not above, not below.*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/services_at_median_uptime)
+[SQL · Hard · on DataDriven](https://datadriven.io/problems/services_at_median_uptime)
 
 ## How it went
 
