@@ -30,7 +30,7 @@ Scored work from [DataDriven](https://datadriven.io/u/primal_vertex_5967), commi
 | [Build Success vs Failure by Repo](./practice/sql/build-success-vs-failure-by-repo) | SQL | Medium | 2026-10-13 |
 | [Platform Speed](./practice/sql/platform-speed) | SQL | Medium | 2026-10-12 |
 | [Between the Spaces](./practice/sql/between-the-spaces) | SQL | Medium | 2026-10-10 |
-| [The Loudest Neighbor](./practice/sql/the-loudest-neighbor) | SQL | Hard | 2026-10-10 |
+| [The Loudest Neighbor](./practice/sql/the-loudest-neighbor) | SQL | Easy | 2026-10-10 |
 | [Where the Money Sits](./practice/sql/where-the-money-sits) | SQL | Easy | 2026-10-10 |
 | [The Token Census](./practice/sql/the-token-census) | SQL | Easy | 2026-10-10 |
 | [Average Accuracy by Framework](./practice/spark/average-accuracy-by-framework) | Spark | Hard | 2026-10-10 |
