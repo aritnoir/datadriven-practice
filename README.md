@@ -26,7 +26,7 @@ Scored work from [DataDriven](https://datadriven.io/u/primal_vertex_5967), commi
 | [Where You Stand](./practice/sql/where-you-stand) | SQL | Easy | 2026-10-19 |
 | [Top Metric Values](./practice/sql/top-metric-values) | SQL | Easy | 2026-10-17 |
 | [Kings of the Aisle](./practice/sql/kings-of-the-aisle) | SQL | Medium | 2026-10-15 |
-| [The Quiet Middle](./practice/sql/the-quiet-middle) | SQL | Easy | 2026-10-14 |
+| [The Quiet Middle](./practice/sql/the-quiet-middle) | SQL | Medium | 2026-10-14 |
 | [Build Success vs Failure by Repo](./practice/sql/build-success-vs-failure-by-repo) | SQL | Medium | 2026-10-13 |
 | [Platform Speed](./practice/sql/platform-speed) | SQL | Medium | 2026-10-12 |
 | [Between the Spaces](./practice/sql/between-the-spaces) | SQL | Medium | 2026-10-10 |
