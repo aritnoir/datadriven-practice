@@ -28,7 +28,7 @@ Scored work from [DataDriven](https://datadriven.io/u/primal_vertex_5967), commi
 | [Kings of the Aisle](./practice/sql/kings-of-the-aisle) | SQL | Hard | 2026-10-15 |
 | [The Quiet Middle](./practice/sql/the-quiet-middle) | SQL | Medium | 2026-10-14 |
 | [When the Build Breaks](./practice/sql/when-the-build-breaks) | SQL | Medium | 2026-10-13 |
-| [Platform Speed](./practice/sql/platform-speed) | SQL | Medium | 2026-10-12 |
+| [Screen Time](./practice/sql/screen-time) | SQL | Medium | 2026-10-12 |
 | [Between the Spaces](./practice/sql/between-the-spaces) | SQL | Medium | 2026-10-10 |
 | [The Loudest Neighbor](./practice/sql/the-loudest-neighbor) | SQL | Easy | 2026-10-10 |
 | [Where the Money Sits](./practice/sql/where-the-money-sits) | SQL | Easy | 2026-10-10 |
