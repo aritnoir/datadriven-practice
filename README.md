@@ -13,7 +13,7 @@ Scored work from [DataDriven](https://datadriven.io/u/primal_vertex_5967), commi
 | [Rating Tiers](./practice/sql/rating-tiers) | SQL | Medium | 2026-11-22 |
 | [Top-Heavy](./practice/python/top-heavy) | Python | Easy | 2026-11-22 |
 | [The Seventh Day](./practice/sql/the-seventh-day) | SQL | Hard | 2026-11-22 |
-| [Campaign Bookend Engagement](./practice/sql/campaign-bookend-engagement) | SQL | Hard | 2026-11-07 |
+| [Big Hello, Big Goodbye](./practice/sql/big-hello-big-goodbye) | SQL | Hard | 2026-11-07 |
 | [Click-Through by Campaign](./practice/sql/click-through-by-campaign) | SQL | Medium | 2026-11-01 |
 | [Error Category Breakdown](./practice/sql/error-category-breakdown) | SQL | Medium | 2026-10-27 |
 | [Hidden Depths](./practice/python/hidden-depths) | Python | Medium | 2026-10-26 |
