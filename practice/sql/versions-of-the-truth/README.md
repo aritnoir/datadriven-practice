@@ -1,8 +1,8 @@
-# Average Accuracy by Framework
+# Versions of the Truth
 
-*Not all frameworks deliver the same accuracy.*
+*Some AI releases go by aliases*
 
-[SQL · Hard · on DataDriven](https://datadriven.io/problems/average_accuracy_by_framework)
+[SQL · Hard · on DataDriven](https://datadriven.io/problems/versions_of_the_truth)
 
 ## How it went
 
