@@ -20,7 +20,7 @@ Scored work from [DataDriven](https://datadriven.io/u/primal_vertex_5967), commi
 | [Nobody's Pager](./practice/sql/nobody-s-pager) | SQL | Easy | 2026-10-26 |
 | [The Trip Aggregator](./practice/python/the-trip-aggregator) | Python | Medium | 2026-10-25 |
 | [Users With Admin Tokens](./practice/sql/users-with-admin-tokens) | SQL | Easy | 2026-10-25 |
-| [Deployment Duration by Status](./practice/sql/deployment-duration-by-status) | SQL | Medium | 2026-10-23 |
+| [One and the Same](./practice/sql/one-and-the-same) | SQL | Medium | 2026-10-23 |
 | [Minimum Parallel Workers](./practice/sql/minimum-parallel-workers) | SQL | Hard | 2026-10-22 |
 | [Before the Clampdown](./practice/sql/before-the-clampdown) | SQL | Hard | 2026-10-20 |
 | [Where You Stand](./practice/sql/where-you-stand) | SQL | Hard | 2026-10-19 |
