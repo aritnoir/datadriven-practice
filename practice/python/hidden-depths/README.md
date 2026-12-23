@@ -1,6 +1,6 @@
 # Hidden Depths
 
-*Each dot marks a level. Rebuild the tree it stands for.*
+*These dots only lead down*
 
 [Python · Medium · on DataDriven](https://datadriven.io/problems/hidden_depths)
 
