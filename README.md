@@ -32,7 +32,7 @@ Scored work from [DataDriven](https://datadriven.io/u/primal_vertex_5967), commi
 | [Between the Spaces](./practice/sql/between-the-spaces) | SQL | Medium | 2026-10-10 |
 | [The Loudest Neighbor](./practice/sql/the-loudest-neighbor) | SQL | Easy | 2026-10-10 |
 | [Where the Money Sits](./practice/sql/where-the-money-sits) | SQL | Easy | 2026-10-10 |
-| [The Token Census](./practice/sql/the-token-census) | SQL | Easy | 2026-10-10 |
+| [Changing the Locks](./practice/sql/changing-the-locks) | SQL | Easy | 2026-10-10 |
 | [Versions of the Truth](./practice/spark/versions-of-the-truth) | Spark | Hard | 2026-10-10 |
 | [Versions of the Truth](./practice/sql/versions-of-the-truth) | SQL | Hard | 2026-10-10 |
 | [Barely Standing](./practice/spark/barely-standing) | Spark | Hard | 2026-10-09 |
