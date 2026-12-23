@@ -18,7 +18,7 @@ Scored work from [DataDriven](https://datadriven.io/u/primal_vertex_5967), commi
 | [Anatomy of a Crash](./practice/sql/anatomy-of-a-crash) | SQL | Medium | 2026-10-27 |
 | [Hidden Depths](./practice/python/hidden-depths) | Python | Medium | 2026-10-26 |
 | [Nobody's Pager](./practice/sql/nobody-s-pager) | SQL | Easy | 2026-10-26 |
-| [The Trip Aggregator](./practice/python/the-trip-aggregator) | Python | Medium | 2026-10-25 |
+| [Well Traveled](./practice/python/well-traveled) | Python | Medium | 2026-10-25 |
 | [Keys to the Kingdom](./practice/sql/keys-to-the-kingdom) | SQL | Easy | 2026-10-25 |
 | [One and the Same](./practice/sql/one-and-the-same) | SQL | Medium | 2026-10-23 |
 | [Skeleton Crew](./practice/sql/skeleton-crew) | SQL | Hard | 2026-10-22 |
