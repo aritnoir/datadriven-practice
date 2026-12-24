@@ -9,7 +9,7 @@ Scored work from [DataDriven](https://datadriven.io/u/primal_vertex_5967), commi
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
 | [The Weight of Giants](./practice/sql/the-weight-of-giants) | SQL | Medium | 2026-11-22 |
-| [Top 10 Slowest Endpoints](./practice/sql/top-10-slowest-endpoints) | SQL | Medium | 2026-11-22 |
+| [Please Hold](./practice/sql/please-hold) | SQL | Medium | 2026-11-22 |
 | [Pecking Order on the Shelf](./practice/sql/pecking-order-on-the-shelf) | SQL | Medium | 2026-11-22 |
 | [Top-Heavy](./practice/python/top-heavy) | Python | Easy | 2026-11-22 |
 | [The Seventh Day](./practice/sql/the-seventh-day) | SQL | Hard | 2026-11-22 |
